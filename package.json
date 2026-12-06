@@ -1,0 +1,8 @@
+{
+  "name": "ou-vivre",
+  "private": true,
+  "description": "OpenSpec tooling for the ou-vivre project",
+  "devDependencies": {
+    "@fission-ai/openspec": "2.3.0"
+  }
+}

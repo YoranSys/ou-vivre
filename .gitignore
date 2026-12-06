@@ -1,0 +1,21 @@
+# Dependencies and builds
+node_modules/
+.venv/
+web/dist/
+__pycache__/
+*.pyc
+
+# Pipeline inputs and intermediate stages (large, rebuilt locally)
+data/
+
+# Published data lives in web/public/<dep>/ (cells.bin.gz, meta.json, pois.geojson) and web/public/territories.json.
+# cells.geojson is a debug export (python -m ouvivre.run --geojson): never published.
+web/public/*/cells.geojson
+
+# Local tooling output
+.playwright-mcp/
+.DS_Store
+
+# Local AI-agent tooling (OpenSpec skills), not part of the project
+.claude/
+.agents/

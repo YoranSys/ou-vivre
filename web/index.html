@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://tiles.openfreemap.org; font-src 'self' https://tiles.openfreemap.org; connect-src 'self' https://tiles.openfreemap.org https://data.geopf.fr; worker-src 'self' blob:; child-src blob:; object-src 'none'; base-uri 'self'; form-action 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <title>Où vivre en France ? Carte des temps de trajet, prix immobiliers et quartiers</title>
+    <meta name="description" content="Carte gratuite pour choisir où habiter en France : temps de trajet en voiture vers écoles, collèges, lycées, médecins, pharmacies et commerces, prix immobiliers DVF et indicateurs de quartier INSEE, par département.">
+    <link rel="canonical" href="https://yoransys.github.io/ou-vivre/">
+    <meta name="theme-color" content="#ffffff">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+    <meta property="og:site_name" content="Où vivre">
+    <meta property="og:title" content="Où vivre en France ? Carte des temps de trajet et prix immobiliers">
+    <meta property="og:description" content="Trouvez les quartiers qui répondent à vos critères : temps de trajet vers écoles, médecins et commerces, prix au m², chômage, propriétaires. Tous les départements de France métropolitaine, Guadeloupe, Martinique, Guyane et La Réunion.">
+    <meta property="og:url" content="https://yoransys.github.io/ou-vivre/">
+    <meta property="og:image" content="https://yoransys.github.io/ou-vivre/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Où vivre",
+        "url": "https://yoransys.github.io/ou-vivre/",
+        "inLanguage": "fr-FR",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Navigateur web",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
+        "areaServed": { "@type": "Country", "name": "France" },
+        "description": "Carte pour choisir où habiter en France : temps de trajet en voiture vers les écoles, médecins, pharmacies et commerces, prix immobiliers DVF et indicateurs de quartier INSEE."
+      }
+    </script>
+  </head>
+  <body>
+    <aside id="panel">
+      <h1>Où vivre en <span id="terr-box"><input id="territory" role="combobox" aria-label="Territoire" aria-autocomplete="list" aria-expanded="false" aria-controls="terr-list" autocomplete="off" spellcheck="false"><ul id="terr-list" role="listbox" aria-label="Territoires"></ul></span></h1>
+      <form id="search" role="search">
+        <input type="search" placeholder="Rechercher une adresse" aria-label="Rechercher une adresse" autocomplete="off">
+        <ul id="hits"></ul>
+      </form>
+      <p class="legend">
+        <span class="sw pass"></span>Tous critères
+        <span class="sw near"></span>Un critère manqué
+        <span class="sw excl"></span>Exclue
+      </p>
+      <button type="button" id="reset">Réinitialiser les critères</button>
+      <form id="controls"></form>
+      <p id="status"></p>
+      <p class="credits">
+        Données : © contributeurs <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> (ODbL), itinéraires OSRM ;
+        INSEE (BPE 2025, recensement 2022) ; DGFiP / Etalab (DVF) ; Éducation nationale ; IGN (adresses, Base Adresse Nationale).
+      </p>
+    </aside>
+    <div id="map"></div>
+    <noscript>
+      <h2>Où vivre en France</h2>
+      <p>Cette carte interactive aide à choisir où habiter en France métropolitaine, en Corse, en Guadeloupe, en Martinique, en Guyane et à La Réunion.
+      Pour chaque carré de 200 m, elle donne le temps de trajet en voiture vers l'école maternelle, l'école élémentaire, le collège, le lycée,
+      le médecin, la pharmacie, l'épicerie et l'hypermarché, le prix immobilier médian (DVF) et des indicateurs de quartier (chômage, diplômes, propriétaires).
+      Les zones proches des grands axes routiers sont signalées. Activez JavaScript pour utiliser la carte.</p>
+    </noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

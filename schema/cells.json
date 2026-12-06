@@ -1,0 +1,19 @@
+{
+  "description": "Properties of each cell feature in web/public/cells.geojson. Shared contract between pipeline and web. Times per category are dynamic: one key t_<category id> per entry of web/public/meta.json.",
+  "fields": {
+    "id": {"type": "string", "desc": "973_<x_min>_<y_min> in EPSG:2972 metres"},
+    "com": {"type": "string|null", "desc": "INSEE commune code"},
+    "t_<cat>": {"type": "int|null", "desc": "car drive minutes to nearest amenity of category; null = unreachable. Categories with bac_levels also get t_<cat>_bac<N>: nearest one with bac success >= N %"},
+    "price": {"type": "int|null", "desc": "DVF median EUR per m2 for the commune, null if n_sales < 10"},
+    "n_sales": {"type": "int", "desc": "qualifying DVF sales used"},
+    "unemp": {"type": "number|null", "desc": "unemployment rate %, IRIS"},
+    "nodip": {"type": "number|null", "desc": "% of 15+ out of school without diploma, IRIS"},
+    "owners": {"type": "number|null", "desc": "% of homeowner households, IRIS"},
+    "cy": {"type": "int|null", "desc": "census year of unemp/nodip/owners"},
+    "excl": {"type": "string", "desc": "comma-separated exclusion reasons: major_road, informal_housing; empty string if none"}
+  },
+  "meta": {
+    "file": "web/public/meta.json",
+    "shape": {"categories": [{"id": "string", "label": "string", "short": "string", "levels": "int[]"}], "sources": {"<name>": "string"}}
+  }
+}

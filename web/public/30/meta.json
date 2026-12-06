@@ -1,0 +1,71 @@
+{
+ "categories": [
+  {
+   "id": "maternelle",
+   "label": "École maternelle",
+   "short": "Ma",
+   "levels": []
+  },
+  {
+   "id": "ecole",
+   "label": "École élémentaire",
+   "short": "É",
+   "levels": []
+  },
+  {
+   "id": "college",
+   "label": "Collège",
+   "short": "Co",
+   "levels": []
+  },
+  {
+   "id": "lycee",
+   "label": "Lycée",
+   "short": "L",
+   "levels": [
+    80,
+    85,
+    90,
+    95
+   ]
+  },
+  {
+   "id": "epicerie",
+   "label": "Épicerie",
+   "short": "Ép",
+   "levels": []
+  },
+  {
+   "id": "hyper",
+   "label": "Hypermarché",
+   "short": "H",
+   "levels": []
+  },
+  {
+   "id": "equestre",
+   "label": "Centre équestre",
+   "short": "C",
+   "levels": []
+  },
+  {
+   "id": "medecin",
+   "label": "Médecin généraliste",
+   "short": "M",
+   "levels": []
+  },
+  {
+   "id": "pharmacie",
+   "label": "Pharmacie",
+   "short": "P",
+   "levels": []
+  }
+ ],
+ "sources": {
+  "routes": "OpenStreetMap contributors (Geofabrik Gard), OSRM",
+  "equipements": "INSEE BPE 2025",
+  "bac": "Éducation nationale, indicateurs de résultat des lycées (GT 2025, pro dernière année publiée)",
+  "prix": "DVF (DGFiP, geo-dvf Etalab) 2021-2025",
+  "quartier": "INSEE recensement, IRIS",
+  "habitat_spontane": "INSEE RP 2022, IRIS: habitations de fortune > 10 % des résidences principales"
+ }
+}

@@ -1,0 +1,55 @@
+# Amenity categories. Add an entry to add a drive-time field (t_<id>) and a map control.
+# bpe: INSEE BPE TYPEQU codes, dept 973, from BPE 2025 (TYPEQU_2025.csv; the INSEE page no longer serves BPE 2024).
+#      File: https://www.insee.fr/fr/statistiques/fichier/8217525/BPE25.parquet
+# osm: "key=value" tags, read from the Geofabrik Guyane extract (nodes, and way centroids).
+#      OSM points within 300 m of a BPE point of the same category are dropped as duplicates.
+- id: maternelle
+  label: École maternelle
+  short: Ma
+  bpe: [C107, C108]  # ÉCOLE MATERNELLE, ÉCOLE PRIMAIRE (maternelle + élémentaire classes)
+  osm: []
+- id: ecole
+  label: École élémentaire
+  short: É
+  bpe: [C108, C109]  # ÉCOLE PRIMAIRE, ÉCOLE ÉLÉMENTAIRE
+  osm: []
+- id: college
+  label: Collège
+  short: Co
+  bpe: [C201]  # COLLÈGE
+  osm: []
+- id: lycee
+  label: Lycée
+  short: L
+  bac_levels: [80, 85, 90, 95]  # adds t_lycee_bac<N>: nearest lycée with bac success >= N % (best of GT/pro)
+  # C301 général/technologique, C302 professionnel, C303 agricole.
+  # C304/C305 (sections inside a lycée) are left out: same sites as C301/C302.
+  bpe: [C301, C302, C303]
+  osm: []
+- id: epicerie
+  label: Épicerie
+  short: Ép
+  bpe: [B201, B202]  # SUPÉRETTE, ÉPICERIE
+  osm: []
+- id: hyper
+  label: Hypermarché
+  short: H
+  # B104 HYPERMARCHÉ ET GRAND MAGASIN (>= 2500 m²): 6 in 973 (5 food hypermarkets around Cayenne/Matoury/
+  # Macouria, 1 grand magasin in Saint-Laurent). Hypermarkets exist, so supermarkets (B105) are not added.
+  bpe: [B104]
+  osm: []
+- id: equestre
+  label: Centre équestre
+  short: C
+  bpe: [F106]  # CENTRE ÉQUESTRE
+  osm: ["leisure=horse_riding"]
+- id: medecin
+  label: Médecin généraliste
+  short: M
+  bpe: [D265]  # 108 in 973; NOMRS "<name>, MÉDECIN"
+  osm: []
+- id: pharmacie
+  label: Pharmacie
+  short: P
+  bpe: [D307]  # 54 in 973
+  osm: []
