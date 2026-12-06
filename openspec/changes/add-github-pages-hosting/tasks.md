@@ -4,8 +4,8 @@ Future work: start only after the owner approves publishing a public repository.
 
 ## 1. Repository
 
-- [ ] 1.1 Update `.gitignore` so `web/public/<dep>/` and `territories.json` are versioned while `data/`, `node_modules/` and `web/dist/` stay ignored; verify `git status` lists the per-territory GeoJSON and no file from `data/`
-- [ ] 1.2 `git init` and first commit; verify no file over 50 MB is committed (`git ls-files | xargs du -m | sort -n | tail`)
+- [x] 1.1 Update `.gitignore` so `web/public/<dep>/` and `territories.json` are versioned while `data/`, `node_modules/` and `web/dist/` stay ignored; verify `git status` lists the per-territory GeoJSON and no file from `data/`
+- [x] 1.2 `git init` and first commit; verify no file over 50 MB is committed (`git ls-files | xargs du -m | sort -n | tail`)
 
 ## 2. Build for Pages
 
@@ -22,7 +22,7 @@ Future work: start only after the owner approves publishing a public repository.
 ## 4. Workflow
 
 - [x] 4.1 Add `.github/workflows/pages.yml`: checkout, Node 24, `npm ci`, `npm test`, `npm run build` in `web/`, 50 MB size guard, upload-pages-artifact, deploy-pages; verify with `actionlint` or a first run on the repository
-- [ ] 4.2 Create the public GitHub repository, enable Pages (source: GitHub Actions) and push; verify the Pages URL loads Guyane and Guadeloupe
+- [x] 4.2 Create the public GitHub repository, enable Pages (source: GitHub Actions) and push; verify the Pages URL loads Guyane and Guadeloupe
 
 ## Workflow follow-up
 
